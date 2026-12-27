@@ -46,3 +46,14 @@ This project helped me understand how to identify computer hardware, retrieve  s
 - Research RAM and storage upgrade compatibility.
 - Document additional diagnostic procedures.
 - Explore Windows device and driver management.
+
+## Project screenshots
+
+### System Information
+![System Information](system-information.png)
+
+### Storage Information
+![Storage Information](storagae-information.png)
+
+### Graphics Information
+![Graphics Information](graphics-information.png)
