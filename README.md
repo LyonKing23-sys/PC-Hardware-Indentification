@@ -50,10 +50,10 @@ This project helped me understand how to identify computer hardware, retrieve  s
 ## Project screenshots
 
 ### System Information
-![System Information](system-information.png)
+![System Information](screenshots/system-information.png)
 
 ### Storage Information
-![Storage Information](storagae-information.png)
+![Storage Information](screenshots/storagae-information.png)
 
 ### Graphics Information
-![Graphics Information](graphics-information.png)
+![Graphics Information](screenshots/graphics-information.png)
